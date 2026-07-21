@@ -1,0 +1,11 @@
+data:
+  seed: 424242
+  units: 180
+  periods: 9
+  true_effect: 1.35
+model:
+  folds: 5
+  trees: 120
+  min_samples_leaf: 8
+output:
+  dpi: 150

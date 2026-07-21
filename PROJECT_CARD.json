@@ -1,0 +1,10 @@
+{
+  "slug": "policy-lift-dml",
+  "title_zh": "面板政策增益双重机器学习",
+  "title_en": "Policy Lift Double Machine Learning",
+  "domain": "因果推断 / 面板数据 / Data analysis",
+  "difficulty": "Hard",
+  "synthetic_benchmark": true,
+  "scientifically_valid": false,
+  "entrypoint": "python run_demo.py --config configs/default.yaml --output artifacts"
+}
